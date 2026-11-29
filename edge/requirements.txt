@@ -1,4 +1,0 @@
-boto3>=1.26
-opencv-python>=4.7
-RPi.GPIO>=0.7
-numpy>=1.24
